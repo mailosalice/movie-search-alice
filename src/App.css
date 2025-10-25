@@ -3,5 +3,68 @@ body {
   font-optical-sizing: auto;
   font-style: normal;
   font-variation-settings: "wdth" 100;
-  background-image: url(../src/assets/p26100351_b_h8_ab.jpg);
+  background: url(../src/assets/p26100351_b_h8_ab.jpg) no-repeat center center / cover;
+  color: white;
+  height: 100vh;
+}
+
+h3 {
+  padding: 10px 20px;
+  border: solid 3px white;
+  display: inline-block;
+  font-size: .6em;
+  border-radius: 5px;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 600;
+}
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+  text-align: center;
+}
+
+.center span:nth-child(1) {
+  font-style: italic;
+  font-family: 'Pacifico', cursive;
+  display:block;
+  margin-bottom: 20px;
+  
+}
+
+.center span:nth-child(2) {
+ 
+  display:block;
+font-size: 1.3em;
+text-transform: uppercase;
+font-family: 'Roboto', sans-serif;
+}
+
+.watchmore {
+  background-color: white;
+  color: rgb(210, 105, 30);
+  padding: 7px 20px;
+  font-size: .8em;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.watchmore:hover {
+  background-color: rgb(210, 105, 30);
+  color: white;
+  transition: all 0.3s ease-in-out;
 }

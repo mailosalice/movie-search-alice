@@ -11,7 +11,7 @@ function App() {
       <div>
         <div className="top">
           <div>
-             <h1>ALICE</h1>
+             <h3>ALICE</h3>
           </div>
             <div className='links'>
                   <a href="">Movies</a>
@@ -26,7 +26,9 @@ function App() {
         </div>
 
         <div className='center'>
-              <h1>Find the Perfect <span>Movie Anytime</span></h1>
+              <h1 className='tagline'><span>Find the Perfect </span>
+                <span>Movie Anytime</span></h1>
+              <a className='watchmore' href="">watch more</a>
         </div>
 
         <div className="bottom">
