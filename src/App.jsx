@@ -1,0 +1,40 @@
+// import { useState } from 'react'
+// import reactLogo from './assets/react.svg'
+// import viteLogo from '/vite.svg'
+import './App.css'
+
+function App() {
+ 
+
+  return (
+    <>
+      <div>
+        <div className="top">
+          <div>
+             <h1>ALICE</h1>
+          </div>
+            <div className='links'>
+                  <a href="">Movies</a>
+                  <a href="">Series</a>
+                  <a href="">contact</a>
+            </div>
+            
+            <div className="media">
+               <i className='fab fa-facebook'></i>
+               <i className='fab fa-twitter'></i>
+            </div>
+        </div>
+
+        <div className='center'>
+              <h1>Find the Perfect <span>Movie Anytime</span></h1>
+        </div>
+
+        <div className="bottom">
+           <p>&copy; 2025 Alice. All rights reserved.</p>
+        </div>
+      </div>
+    </>
+  )
+}
+
+export default App
