@@ -76,3 +76,19 @@ font-family: 'Roboto', sans-serif;
   text-align: center;
   font-size: .8em;
 }
+
+.media {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.media i {
+  font-size: 17px;
+  margin: 0 10px;
+}
+
+.media img {
+  width: 30px;
+  margin: 0 20px;
+}
+

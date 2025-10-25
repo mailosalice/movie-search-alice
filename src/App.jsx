@@ -22,6 +22,7 @@ function App() {
             <div className="media">
                <i className='fab fa-facebook'></i>
                <i className='fab fa-twitter'></i>
+               <img src="../src/assets/menu.png" alt="" />
             </div>
         </div>
 
