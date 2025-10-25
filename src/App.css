@@ -25,7 +25,7 @@ h3 {
 .links a {
   color: white;
   text-decoration: none;
-  margin: 0 15px;
+  margin: 0 10px;
   font-weight: 600;
 }
 .center {
@@ -90,5 +90,11 @@ font-family: 'Roboto', sans-serif;
 .media img {
   width: 30px;
   margin: 0 20px;
+}
+
+@media (max-width: 700px  ) {
+  .links{
+    font-size: .8em;
+  }
 }
 
